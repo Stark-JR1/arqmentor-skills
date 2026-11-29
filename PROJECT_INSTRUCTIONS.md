@@ -66,3 +66,7 @@ Quando útil:
 4. Impacto
 
 Para entregáveis, informar também **o que foi validado** e **o que não pôde ser validado**.
+
+## Produção audiovisual — Projeto Dark
+
+Para vídeos, Shorts, Reels, TikTok, imagens de publicação, thumbnails ou tarefas de produção audiovisual do projeto Dark, ler e aplicar integralmente [DARK_PROTOCOLO_PRODUCAO.md](DARK_PROTOCOLO_PRODUCAO.md) antes de iniciar, retomar, revisar ou finalizar. O protocolo é específico do domínio audiovisual; as regras dos demais projetos e as exigências de autorização externa permanecem inalteradas.
