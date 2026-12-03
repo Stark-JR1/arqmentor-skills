@@ -1,0 +1,83 @@
+[
+  {
+    "id": "city",
+    "title": "Cidade",
+    "url": "https://media.pocketgamer.com/artwork/na-37474-1781594732/kingshot-ios-android-hands-on-gameplay_jpg_640.jpg",
+    "source": "https://www.pocketgamer.com/kingshot/hands-on/",
+    "notes": "Construções rotuladas, relógio, recursos, sino",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  },
+  {
+    "id": "town_center",
+    "title": "Centro da cidade",
+    "url": "https://mumuglobal-res.fp.ps.easebar.com/file/698054b3fc7eef7b894542b80K1jzMyM03",
+    "source": "https://www.mumuplayer.com/blog/kingshot-beginner-guide.html",
+    "notes": "Nível, melhoria, atributos",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  },
+  {
+    "id": "heroes",
+    "title": "Heróis",
+    "url": "https://mumuglobal-res.fp.ps.easebar.com/file/69bbbee8a304ebf3cdcb9e94Ts9Uc4Fi03",
+    "source": "https://www.mumuplayer.com/blog/kingshot-ranked-mode-guide.html",
+    "notes": "Retratos, níveis, estrelas e classe",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  },
+  {
+    "id": "alliance",
+    "title": "Aliança",
+    "url": "https://i0.wp.com/gamingonphone.com/wp-content/uploads/2025/04/kingshot-alliance.jpg",
+    "source": "https://gamingonphone.com/guides/kingshot-guide-how-to-earn-gems-for-free/",
+    "notes": "Nome, líder, poder, membros",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  },
+  {
+    "id": "deployment",
+    "title": "Formação",
+    "url": "https://app-time.ru/uploads/posts/inner/2025/04/220420251303287094f0.webp",
+    "source": "https://app-time.ru/post/tri-soveta-po-ohote-na-medvedya-v-kingshot-ot-top-1-igroka",
+    "notes": "Heróis, classes de tropas e quantidade",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  },
+  {
+    "id": "growth_event",
+    "title": "Evento de crescimento",
+    "url": "https://shop.ldrescdn.com/rms/ld-space/process/img/41cb9d73e29b4d1d9317caf2137c94971756625825.webp?x-oss-process=image%2Fformat%2Cwebp",
+    "source": "https://www.ldshop.gg/blog/kingshot/maximize-resource-gains-by-utilizing-event.html",
+    "notes": "Abas de dias, progresso, recompensas; não confundir com painel Crescimento",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  },
+  {
+    "id": "commercial",
+    "title": "Ofertas comerciais",
+    "url": "https://pic.bittopup.com/apiUpload/9922d068a7e2c8401078f042be19d408.jpg",
+    "source": "https://bittopup.com/zh-hk/article/Cheapest-Way-to-Recharge-KingShot-2026-Platform-Price-Comparison-Free-Gift-Codes",
+    "notes": "Preços, pacotes e cartões: parar",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  },
+  {
+    "id": "drill",
+    "title": "Treino de heróis",
+    "url": "https://www.kingshot.wiki/guide-assets/drill-camp-explained.webp",
+    "source": "https://www.kingshot.wiki/guides/drill-camp-explained",
+    "notes": "Instrutores e vagas; ilustração de guia",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  },
+  {
+    "id": "rally",
+    "title": "Detalhes de reunião",
+    "url": "https://cacle.kingshotguide.org/cdn-cgi/image/width%3D1200%2Cquality%3D75%2Cformat%3Dauto/guideImage/kingshot_champion_way_guide/Gameplay.webp",
+    "source": "https://www.kingshotguide.org/guide/kingshot_champion_way_guide",
+    "notes": "Alvo, custo e tempo; não iniciar reunião",
+    "status": "public_unvalidated",
+    "automatic_action": false
+  }
+]
