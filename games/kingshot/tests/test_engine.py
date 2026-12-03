@@ -1,4 +1,5 @@
-import copy,json,pathlib,tempfile,unittest
+import copy,json,pathlib,sqlite3,tempfile,unittest
+from unittest.mock import patch
 from engine import candidate,apply_simulation
 from memory import ingest,summary
 ROOT=pathlib.Path(__file__).resolve().parents[1]
@@ -47,4 +48,19 @@ class Engine(unittest.TestCase):
   r={'source_kind':'public_reference','sha256':'a'*64,'analysis_time_utc':'2026-12-02T00:00:00Z','classification':{'candidate':None,'status':'UNKNOWN','authorized_device_action':False}}
   with tempfile.TemporaryDirectory() as d:
    db=pathlib.Path(d)/'test.db';self.assertTrue(ingest(db,r));self.assertFalse(ingest(db,r));r['source_kind']='user_supplied_screenshot';self.assertTrue(ingest(db,r));self.assertEqual(len(summary(db)),2)
+ def test_memory_closes_connections(self):
+  r={'source_kind':'public_reference','sha256':'a'*64,'analysis_time_utc':'2026-12-02T00:00:00Z','classification':{'candidate':None,'status':'UNKNOWN','authorized_device_action':False}}
+  connect=sqlite3.connect
+  opened=[]
+  def track(*args,**kwargs):
+   con=connect(*args,**kwargs);opened.append(con);return con
+  with tempfile.TemporaryDirectory() as d:
+   db=pathlib.Path(d)/'test.db'
+   with patch('memory.sqlite3.connect',side_effect=track):
+    self.assertTrue(ingest(db,r))
+    self.assertEqual(len(summary(db)),1)
+    with self.assertRaises(sqlite3.OperationalError):summary(pathlib.Path(d)/'empty.db')
+   self.assertEqual(len(opened),3)
+   for con in opened:
+    with self.assertRaises(sqlite3.ProgrammingError):con.execute('SELECT 1')
 if __name__=='__main__':unittest.main()
