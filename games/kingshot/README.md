@@ -23,3 +23,8 @@ knowledge (catálogos, mapa, fontes, referências) -> vision (OCR incerto) -> me
 - Dashboard local e entrada por voz: evoluções após consolidar estado e missões, não necessárias para decidir.
 ## Regras de continuidade
 Uma base versionada, alterações acumuladas, nenhuma distribuição de pacote por etapa. Leia AGENTS.md. Não postar imagens do usuário, tokens, segredos, logs de conta ou banco.
+
+## Monitor de leitura local (opcional)
+Quando o conjunto estiver pronto para instalação, em Windows com o jogo aberto:
+    python monitor.py --adb "X:\02_RUNTIME\platform-tools\adb.exe" --serial SEU_SERIAL --watch --interval 30
+O monitor verifica o pacote em primeiro plano antes e depois da captura, ignora imagens idênticas, executa OCR local e armazena somente relatório em SQLite. Interrompe ao detectar tela desconhecida, alerta comercial, mudança de foco ou erro. Nenhum toque. Não armazena a imagem bruta; exclui texto e números do relatório de alerta comercial. A checagem de foco não elimina totalmente risco de overlays; use em dispositivo dedicado e não abra apps privados durante a monitoração. Não execute dentro de Codex com permissões de ADB irrestrito. Se o Android apresentar formato de dumpsys diferente, o monitor falha fechado. Teste real ainda pendente. Ctrl+C encerra.
