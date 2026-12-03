@@ -1,0 +1,11 @@
+{
+ "source":"synthetic", "screen_known":true, "commercial":false,"emergency_stop":false,
+ "stock":{"food":100000,"wood":100000,"stone":10000,"iron":10000,"stamina":100},
+ "construction_idle":true,"levels":{"storehouse":12,"academy":12,"barracks":12},
+ "construction_options":{"storehouse":{"verified":true,"premium":false,"cost":{"wood":10000,"food":5000}}},
+ "training":{"infantry":{"idle":true,"options":[{"tier":3,"batch":100,"unlocked":true,"verified":true,"premium":false,"cost":{"food":1000}},{"tier":4,"batch":100,"unlocked":true,"verified":true,"premium":false,"cost":{"food":2000}}]}},
+ "research_idle":true,"research_options":{"growth":{"verified":true,"premium":false,"cost":{"food":1000}}},
+ "help_pending":true,"help_option":{"verified":true,"premium":false,"cost":{}},
+ "march_idle":true,
+ "hunt_options":[{"id":"mock-1","level":1,"travel_seconds":40,"verified":true,"premium":false,"pve":true,"can_win":true,"cost":{"stamina":10}},{"id":"mock-2","level":2,"travel_seconds":20,"verified":true,"premium":false,"pve":true,"can_win":true,"cost":{"stamina":10}}]
+}
