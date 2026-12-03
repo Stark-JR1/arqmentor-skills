@@ -1,0 +1,11 @@
+{
+  "id": "rotina_cidade",
+  "priority": ["construction", "training", "research", "alliance_help", "alliance_rally", "hunting"],
+  "construction": [{"id":"storehouse","target":13},{"id":"academy","target":13},{"id":"barracks","target":13}],
+  "training": {"classes":["infantry","cavalry","archer"],"choice":"highest_unlocked_affordable","max_batch":500},
+  "research": ["growth","economy","battle"],
+  "hunting":{"levels":[1,2,3],"max_travel_seconds":60,"min_stamina_reserve":20},
+  "ordinary_resource_reserve":{"food":10000,"wood":10000,"stone":1000,"iron":1000},
+  "purchase_budget":0,
+  "mode":"simulation"
+}
