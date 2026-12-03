@@ -50,3 +50,5 @@ Não perguntar por detalhe reversível que possa ser validado depois.
 ## Produção audiovisual — Projeto Dark
 
 Para vídeos, Shorts, Reels, TikTok, imagens de publicação, thumbnails ou tarefas de produção audiovisual do projeto Dark, ler e aplicar integralmente [DARK_PROTOCOLO_PRODUCAO.md](DARK_PROTOCOLO_PRODUCAO.md) antes de iniciar, retomar, revisar ou finalizar. O protocolo é específico do domínio audiovisual; as regras dos demais projetos e as exigências de autorização externa permanecem inalteradas.
+
+Para pesquisa e escrita narrativa do projeto Dark, ativar também [dark-writing](.agents/skills/dark-writing/SKILL.md), consultando somente os módulos pertinentes. Preservar o protocolo audiovisual e demais domínios.

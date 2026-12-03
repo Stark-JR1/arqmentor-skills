@@ -19,3 +19,4 @@
 | inventory-operations | estoque, almoxarifado, cadastro e etiquetas |
 | administrative-processes | RC, PC, NF, boleto, medições e pendências |
 | file-organization | nomes, pastas, arquivamento e rastreabilidade |
+| [dark-writing](.agents/skills/dark-writing/SKILL.md) | pesquisa, filosofia aplicada, roteiro mestre, episódios curtos e validação narrativa |
