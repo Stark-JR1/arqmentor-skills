@@ -1,6 +1,6 @@
 # DARK — Protocolo de produção audiovisual
 
-> Versão 1.2 | 30/11/2026 | Status: padrão operacional do projeto Dark | Idioma padrão: PT-BR
+> Versão 1.3 | 04/12/2026 | Status: padrão operacional do projeto Dark | Idioma padrão: PT-BR
 > Aplicação: vídeos de canais dark, narrativas bíblicas, HQs e outros nichos informativos.
 > Objetivo: reduzir alucinações, inconsistências visuais, retrabalho e riscos de publicação.
 
@@ -203,18 +203,15 @@ Cada cena tem ID estável, objetivo narrativo, texto de narração, intervalo de
 - Cada imagem deve comunicar o trecho narrado e ter função; evitar imagens genéricas apenas para preencher tempo.
 - Registrar enquadramento, emoção, ação principal, direção do olhar, posição dos personagens, área livre para legendas e movimento previsto.
 - Duração por imagem depende da narração e do ritmo; não impor um número fixo de imagens por minuto.
-- Conferir cobertura integral do roteiro antes de gerar ativos; manter exemplos separados de cenas efetivas. Planejar orçamento de imagens conforme o teto de 20, incluindo piloto, thumbnail e correções.
+- Conferir cobertura integral do roteiro antes de gerar ativos; manter exemplos separados de cenas efetivas. Planejar as imagens conforme a necessidade narrativa, sem cota numérica.
 
 ## 9. SUKUNA — Geração e revisão de imagens
 
-### 9.0 Limite absoluto de geração: 20 imagens por vídeo
+### 9.0 Planejamento visual sem limite numérico
 
-- Máximo de **20 imagens geradas por vídeo**, sem exceções. Contabilizar cada imagem retornada, inclusive piloto, referências geradas, alternativas, descartes, correções, thumbnail e resultados múltiplos. Reutilizar uma imagem na edição não consome nova geração.
-- Antes de gerar, estabelecer orçamento por finalidade no storyboard e na ficha de produção; registrar total gerado, reservado e saldo. A soma das alocações não pode exceder 20.
-- O piloto integra a alocação narrativa quando aproveitado. Se descartado, permanece contado; qualquer substituição consome nova unidade.
-- Conferir saldo antes de cada chamada e limitar as saídas ao saldo. Não iniciar chamadas com quantidade imprevisível que possa ultrapassar o teto. Registrar falhas e não presumir saldo quando a quantidade retornada não puder ser confirmada.
-- No teto, interromper novas gerações. Resolver com ativos existentes validados, edição, recortes, reenquadramento e movimento, ou revisar a montagem. Se persistir falha bloqueante, registrar o bloqueio; não exceder o limite.
-- Distribuição inicial recomendada para um Short: até 16 imagens narrativas (piloto incluso), 1 thumbnail e 3 de reserva. Orçamento ajustável, nunca obrigação de consumir 20.
+- Não há limite interno fixo de imagens geradas nem de imagens utilizadas no vídeo final. A quantidade é definida pela narrativa, pelo ritmo, pela continuidade e pela qualidade visual.
+- Gerar, corrigir, substituir e reaproveitar ativos conforme necessário. Não interromper correções nem comprometer a qualidade para cumprir uma cota. Limitações reais da ferramenta ou do serviço devem ser informadas separadamente.
+- Registrar os ativos e suas versões no manifesto para rastreabilidade; não usar a contagem como trava de produção. Tratar a capa como ativo editorial separado.
 
 ### 9.1 Prompt padrão
 
@@ -354,7 +351,7 @@ Antes de declarar concluído, revisar a versão final e registrar resultado de c
 
 ### Visual e áudio
 - [ ] Todas as cenas previstas presentes e na ordem correta, sem ativos ausentes.
-- [ ] Contagem acumulada de imagens geradas (inclusive descartes, alternativas, correções e thumbnail) não excede 20; manifesto reconciliado.
+- [ ] Manifesto reconciliado; imagens selecionadas atendem à narrativa e à qualidade, sem cota numérica.
 - [ ] Perfil de publicação, proporção, dimensões finais e áreas seguras conferidos; variantes multiplataforma revisadas separadamente.
 - [ ] Imagens validadas individualmente e comparadas entre cenas.
 - [ ] Narrativa, imagem, cortes, áudio e legendas sincronizados.
@@ -462,7 +459,9 @@ Referências públicas consultadas em 29/11/2026. Revalidar regras e licenças n
 
 ### Changelog
 
-- v1.2 (30/11/2026): limite absoluto de 20 imagens por vídeo, orçamento e contagem acumulada, bloqueio de geração no teto e gate de validação.
+- v1.3 (04/12/2026): por decisão expressa do usuário, revoga todas as cotas internas de geração e de uso final de imagens; preserva rastreabilidade e gates qualitativos. Substitui a regra anterior.
+
+- v1.2 (30/11/2026, regra revogada na v1.3): limite absoluto de 20 imagens por vídeo, orçamento e contagem acumulada, bloqueio de geração no teto e gate de validação.
 - v1.1 (29/11/2026): matriz por destino de publicação, seleção automática de perfil quando definido, PNG preferencial, áreas seguras, dimensões reais, variantes multiplataforma e validação técnica de ativos.
 
 - v1.0 (29/11/2026): criação do protocolo, fluxo AIZEN/SUKUNA/ITACHI, continuidade visual, direitos autorais, retomada por estado, controle de versões, validação e entrega.
