@@ -1,6 +1,6 @@
 # DARK-STYLE-02 — Biblical Cinematic Anime
 
-> Versão 1.0 | 02/12/2026 | Projeto DARK — Ecos da Eternidade
+> Versão 1.1 | 04/12/2026 | Projeto DARK — Ecos da Eternidade
 > Aplicação inicial: Gideão e os 300 (Juízes 6–8).
 > Status: referência estética aprovada pelo usuário; piloto e ficha de personagem pendentes.
 > Complementa o DARK_PROTOCOLO_PRODUCAO.md; não substitui o DARK-STYLE-01.
@@ -102,12 +102,11 @@ STYLE: [inserir prompt mestre DARK-STYLE-02 integral]
 
 Preparar camadas visualmente distinguíveis para movimento posterior; não gerar camadas extras automaticamente. Efeitos de poeira, fogo e vento são opcionais, subordinados à narrativa. Não pressupor que o motor de montagem já suporta todos os efeitos.
 
-## 8. Continuidade e orçamento
+## 8. Continuidade e planejamento visual
 
 - Definir ficha de Gideão e referências dos personagens recorrentes antes do lote completo. Rosto, cabelo, barba e proporções ficam fixos após aprovação; vestes variam apenas com justificativa narrativa.
 - Aprovar um piloto no estilo selecionado. Não trocar para realismo, graphic novel ou 3D entre cenas.
-- Teto absoluto: 20 imagens geradas por vídeo, incluindo piloto, fichas geradas, descartes, correções e thumbnail. Reutilização de imagem existente não consome nova geração.
-- Orçamento sugerido: 2 referências/piloto, até 14 imagens narrativas, 1 thumbnail, 3 reservas. Ajustar ao storyboard; não é obrigação consumir o teto.
+- Não existe cota interna para imagens geradas ou utilizadas no vídeo final. Definir a quantidade pelo storyboard, ritmo e qualidade; corrigir ou gerar novas imagens quando necessário. A capa é um ativo separado. Restrições reais da ferramenta devem ser informadas à parte.
 - Registrar ID, versão, prompt, referência, fonte bíblica, dimensões, status e contagem no manifesto. Preservar versões válidas.
 
 ## 9. Gate ITACHI — antes de aceitar uma imagem
@@ -120,8 +119,10 @@ Preparar camadas visualmente distinguíveis para movimento posterior; não gerar
 - [ ] Iluminação coerente; legibilidade vertical e área segura preservadas.
 - [ ] Sem textos, marcas, interface ou elementos modernos.
 - [ ] Arquivo real inspecionado, dimensões conferidas e manifesto atualizado.
-- [ ] Contagem acumulada não ultrapassa 20.
+- [ ] A seleção cobre o roteiro e atende aos critérios de qualidade, sem cota numérica.
 
 ## 10. Estado e decisões
 
-Estilo e imagem de referência: aprovados pelo usuário. Identificador DARK-STYLE-02, subtítulo Epic Golden Edition, paleta HEX, orçamento e ambientes candidatos: propostas operacionais. Roteiro final, ficha de Gideão, storyboard e piloto: pendentes de confirmação. Nenhuma imagem nova foi gerada para elaborar este documento. A referência original deve ser preservada junto aos arquivos do projeto; este Markdown não incorpora a imagem. Não houve alteração no GitHub, Notion ou Obsidian durante a elaboração original; este documento foi posteriormente publicado no GitHub para consultas futuras.
+Estilo e imagem de referência: aprovados pelo usuário. Identificador DARK-STYLE-02, subtítulo Epic Golden Edition, paleta HEX e ambientes candidatos: propostas operacionais. Roteiro final, ficha de Gideão, storyboard e piloto: pendentes de confirmação. Nenhuma imagem nova foi gerada para elaborar este documento. A referência original deve ser preservada junto aos arquivos do projeto; este Markdown não incorpora a imagem. Não houve alteração no GitHub, Notion ou Obsidian durante a elaboração original; este documento foi posteriormente publicado no GitHub para consultas futuras.
+
+Histórico v1.1 (04/12/2026): revoga o teto interno de imagens conforme decisão expressa do usuário; mantém a direção artística e os controles de qualidade.
