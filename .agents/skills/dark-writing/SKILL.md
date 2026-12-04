@@ -4,7 +4,7 @@ description: Pesquisa e escrita narrativa DARK; seleciona competências filosóf
 ---
 # DARK WRITING — Skill principal
 
-> v0.4 experimental | 04/12/2026 | Acrescenta controle de roteiro canônico e ciclo de aprendizado editorial por exemplos aprovados; hipóteses de desempenho continuam em teste.
+> v0.5 experimental | 04/12/2026 | Mantém o controle de roteiro canônico e aprendizado editorial; revoga cotas internas de imagens.
 
 ## 1. Roteamento
 
@@ -131,7 +131,7 @@ Adicionar fichas na subpasta pertinente, com nome ASCII minúsculo, fontes verif
 - Cada aprovação ou correção explícita gera um registro versionado: ID do roteiro e fonte, versão, decisão do usuário, diferença em relação ao candidato anterior, padrões narrativos observados, hipóteses reutilizáveis, limites de generalização, duração medida quando disponível e resultado de publicação quando conhecido. Distinguir seleção editorial, validação técnica e desempenho real. Atualizar esta skill ou a ficha pertinente quando houver aprendizado generalizável; manter exemplos como casos, não moldes obrigatórios.
 - Gate antes de gerar voz, storyboard, capa ou render: registrar o arquivo canônico escolhido pelo usuário, versão e SHA-256 do conteúdo real, vincular todos os derivados a essa versão e conferir a seção Narração. Se nova escolha substituir a anterior, preservar versões antigas como histórico e marcar voz, mapa, legendas, capa e demais dependências incompatíveis como obsoletas; não reutilizar áudio antigo por engano. Reconciliar a identidade editorial do episódio com o título interno do arquivo e a série publicada; não renumerar a publicação automaticamente.
 - Caso Gideão, correção de 04/12/2026: o usuário indicou `GIDEAO_SHORT_03_v001.md` (título "Gideão: A noite em que o inimigo entrou em colapso", originalmente proposta DARK WRITING v0.2) como roteiro correto para a montagem atual, substituindo a escolha anterior baseada no sonho. A referência editorial agora é a abertura concreta e contrastante (trezentos homens, objetos inesperados), pergunta específica, progressão de ações com frases curtas e pausas motivadas, resolução da batalha, explicação do propósito declarado em Juízes 7:2 e reflexão final conectada ao paradoxo. Não inserir sonho ou gancho do ouro se não estiverem na narração selecionada. Preservar a ação divina explicitamente atribuída pelo relato em Juízes 7:22; não inventar mecanismo. O novo fechamento usa contemplação e mensagem separada da voz, seguida da identidade do canal se aplicável. A referência à paz de quarenta anos pertence a Juízes 8:28. O arquivo registra 134 palavras e estimativa de duração, ainda não medidas nesta seleção. A versão anterior teve 80,425 s de narração na velocidade 1.03 e foi aceita com exceção de duração, mas esse áudio não corresponde ao roteiro agora selecionado. A prévia anterior recebeu queixa de lag; causa e correção não validadas. Não confundir esta seleção com evidência de retenção nem com a aprovação de publicação.
-- Limite visual operacional confirmado pelo usuário: até 20 imagens efetivamente utilizadas no vídeo final, não 20 tentativas de geração; descartes e correções não consomem o limite e a capa é separada. Se documentos anteriores divergirem, sinalizar conflito e reconciliar antes da próxima produção. Preferir reutilizar ativos compatíveis com o novo roteiro, sem forçar cenas fora de contexto.
+- Regra visual vigente (decisão expressa do usuário em 04/12/2026): não há limite interno de gerações nem de imagens efetivamente utilizadas. A narrativa, o ritmo e a qualidade determinam a quantidade; a capa permanece separada. Reutilizar ativos compatíveis sem forçar cenas fora de contexto. A decisão revoga tanto o teto de 20 gerações quanto o teto de 20 imagens finais. Informar eventuais limites reais da ferramenta separadamente.
 
 ## 9. Evidência piloto e histórico desta versão
 
@@ -143,3 +143,5 @@ Histórico local: v0.3 experimental (04/12/2026) — adiciona motores narrativos
 
 
 Histórico local: v0.4 experimental (04/12/2026) — adiciona o gate de roteiro canônico e dependências, registro cumulativo de exemplos e correções editoriais, seleção do roteiro do colapso de Midiã e limites de validação. Mantém o caso v0.3 como histórico, sem confundi-lo com a versão selecionada para a montagem atual.
+
+Histórico local: v0.5 experimental (04/12/2026) — revoga as cotas de imagens conforme correção expressa do usuário; demais regras narrativas preservadas.
