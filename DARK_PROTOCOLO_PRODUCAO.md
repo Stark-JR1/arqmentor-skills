@@ -1,6 +1,6 @@
 # DARK — Protocolo de produção audiovisual
 
-> Versão 1.3 | 04/12/2026 | Status: padrão operacional do projeto Dark | Idioma padrão: PT-BR
+> Versão 1.4 | 10/12/2026 | Status: padrão operacional do projeto Dark | Idioma padrão: PT-BR
 > Aplicação: vídeos de canais dark, narrativas bíblicas, HQs e outros nichos informativos.
 > Objetivo: reduzir alucinações, inconsistências visuais, retrabalho e riscos de publicação.
 
@@ -78,14 +78,15 @@ canva_design_id: null
 canva_edit_url: null
 etapa_atual: 00
 status: PLANEJADO
-limite_imagens_geradas: 20
+limite_imagens_geradas: null
 imagens_geradas: 0
-orcamento_imagens: {narrativas: null, thumbnail: null, reserva: null}
 cenas_aprovadas: []
 pendencias: []
 decisoes: []
 proxima_acao: PENDENTE
 ```
+
+Na ficha, `limite_imagens_geradas: null` significa ausência de cota interna de geração ou de uso final. `imagens_geradas` é apenas um contador de rastreabilidade, não uma condição de avanço, bloqueio ou validação. Não interpretar cotas antigas como regras vigentes; limitações reais da ferramenta ou do serviço devem ser registradas separadamente, conforme a seção 9.0.
 
 Estados: `PLANEJADO`, `EM_EXECUCAO`, `GERADO`, `EM_REVISAO`, `VALIDADO`, `APROVADO_USUARIO`, `BLOQUEADO`, `INVALIDADO`, `EXPORTADO`, `CONCLUIDO`, `PUBLICADO`. A aprovação humana só existe quando explicitamente concedida; validação interna não equivale a aprovação humana. `CONCLUIDO` não implica `PUBLICADO`.
 
@@ -458,6 +459,8 @@ Os comandos são convenções de linguagem natural, não scripts instalados ou a
 Referências públicas consultadas em 29/11/2026. Revalidar regras e licenças na data de uso. A consulta ao guia de produção de vídeo do Canva foi bloqueada pelo plano disponível; as instruções de Canva deste manual são práticas operacionais propostas, não uma reprodução do guia oficial nem teste de exportação.
 
 ### Changelog
+
+- v1.4 (10/12/2026): corrige os campos residuais da ficha de produção (seção 4.1), remove o orçamento numérico de imagens e explicita que a contagem serve somente à rastreabilidade, em conformidade com a revogação de cotas da v1.3. Preserva os demais controles.
 
 - v1.3 (04/12/2026): por decisão expressa do usuário, revoga todas as cotas internas de geração e de uso final de imagens; preserva rastreabilidade e gates qualitativos. Substitui a regra anterior.
 
