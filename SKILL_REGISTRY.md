@@ -3,6 +3,7 @@
 | Skill | Finalidade |
 |---|---|
 | aizen-router | roteamento, risco, ambiguidades e ordem de execução |
+| sukuna-execution | execução transversal, correção de causa raiz, preservação, otimização, fallback e evidências para ITACHI |
 | itachi-release-gate | validação final obrigatória |
 | excel-workbook-engineer | XLSX/XLSM/CSV, fórmulas, layout, impressão e automação |
 | powerbi-engineer | Power Query, modelo, DAX, PBIX/PBIP |

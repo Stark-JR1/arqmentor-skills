@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.0.1 — Formalização de SUKUNA (10/12/2026)
+- cria a skill transversal sukuna-execution;
+- integra o fluxo AIZEN/SUKUNA/ITACHI ao registro, manifesto, roteamento e protocolo DARK;
+- reforça a verificação estrutural e adiciona cenários de aceitação; preserva autorizações e regras de domínio.
+
 ## v2.0.0 — Estável para teste
 - adiciona `PROJECT_INSTRUCTIONS.md` pronto para Projeto GPT;
 - adiciona matriz de fallback de ferramentas;

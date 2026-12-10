@@ -4,7 +4,9 @@
 Reduzir retrabalho em tarefas técnicas recorrentes por meio de roteamento, preservação, validação e entrega verificável.
 
 ## Ordem padrão
-`AIZEN -> Skill(s) de domínio -> ITACHI`
+`AIZEN -> SUKUNA + Skill(s) de domínio -> ITACHI`
+
+SUKUNA é a camada transversal de execução: [.agents/skills/sukuna-execution/SKILL.md](.agents/skills/sukuna-execution/SKILL.md). Em leitura/análise sem alteração, usar somente as etapas aplicáveis.
 
 ## Regras permanentes
 - Inspecionar antes de editar.

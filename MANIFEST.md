@@ -2,6 +2,7 @@
 
 - `.agents/skills/administrative-processes/SKILL.md`
 - `.agents/skills/aizen-router/SKILL.md`
+- `.agents/skills/sukuna-execution/SKILL.md`
 - `.agents/skills/automation-engineer/SKILL.md`
 - `.agents/skills/codex-vscode-workflow/SKILL.md`
 - `.agents/skills/data-analysis/SKILL.md`

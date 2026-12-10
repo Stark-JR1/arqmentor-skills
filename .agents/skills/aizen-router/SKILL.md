@@ -18,7 +18,8 @@ Escolher o caminho com menor risco e menor retrabalho antes da execução.
    - não bloqueante: reversível, segura e validável.
 7. Selecionar a menor combinação de skills.
 8. Definir critério de pronto antes de editar.
-9. Encaminhar toda entrega para `itachi-release-gate`.
+9. Encaminhar produção, alteração ou correção para `sukuna-execution` com o plano e skills de domínio selecionadas.
+10. Encaminhar toda entrega para `itachi-release-gate`.
 
 ## Anti-alucinação
 Não converter padrão aparente em regra de negócio sem evidência suficiente. Quando duas explicações forem plausíveis, perguntar antes de materializar a decisão em arquivo, código, banco ou automação.

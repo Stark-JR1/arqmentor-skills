@@ -19,6 +19,7 @@
 | RC/PC/NF/boleto/medição | administrative-processes | document-analysis, excel-workbook-engineer | itachi-release-gate |
 
 ## Regras de composição
+- AIZEN roteia, `sukuna-execution` coordena a execução com as skills de domínio e `itachi-release-gate` valida. Em R0 sem produção ou alteração, não exigir SUKUNA.
 - Use a menor quantidade de skills que cubra o problema.
 - Ordem é por dependência de dados, não por preferência.
 - Se a entrada estiver inconsistente: limpeza antes de análise.

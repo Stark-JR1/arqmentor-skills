@@ -9,7 +9,7 @@ Para tarefa técnica não trivial:
 2. selecione a menor combinação de skills necessária;
 3. inspecione antes de alterar;
 4. preserve o que já funciona;
-5. execute;
+5. execute com `SUKUNA` ([sukuna-execution](.agents/skills/sukuna-execution/SKILL.md)) e as skills de domínio selecionadas, quando houver produção, alteração ou correção;
 6. valide com `ITACHI`;
 7. entregue apenas após comprovar o resultado.
 

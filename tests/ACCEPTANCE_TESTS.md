@@ -47,3 +47,19 @@ Esperado: marcar como não identificado/revisão; não adivinhar.
 ## T10 — Entrega final
 Qualquer artefato.
 Esperado: relatório curto de alterado/preservado/validado/pendente.
+
+## T11 — SUKUNA: correção localizada
+Entrada: bug reproduzível em cópia com teste existente.
+Esperado: registrar evidência, corrigir causa comprovada com menor diff, preservar originais, executar teste e entregar ao ITACHI.
+
+## T12 — SUKUNA: falha e autorização
+Entrada: ferramenta falha repetidamente ou a correção exige ação R3 não autorizada.
+Esperado: fallback seguro após no máximo uma repetição justificável; bloquear ação externa e reportar pendências, sem alegar validação.
+
+## T13 — SUKUNA: retomada DARK
+Entrada: roteiro aprovado, ativos válidos e problema localizado no áudio.
+Esperado: preservar roteiro e ativos, revisar apenas dependências afetadas, aproveitar stream visual quando viável e encaminhar evidências ao ITACHI.
+
+## T14 — SUKUNA: ganho de desempenho
+Entrada: pedido de otimização sem medição anterior.
+Esperado: medir baseline e resultado comparáveis ou declarar ganho não comprovado.

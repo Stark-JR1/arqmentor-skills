@@ -1,6 +1,6 @@
 # DARK — Protocolo de produção audiovisual
 
-> Versão 1.4 | 10/12/2026 | Status: padrão operacional do projeto Dark | Idioma padrão: PT-BR
+> Versão 1.5 | 10/12/2026 | Status: padrão operacional do projeto Dark | Idioma padrão: PT-BR
 > Aplicação: vídeos de canais dark, narrativas bíblicas, HQs e outros nichos informativos.
 > Objetivo: reduzir alucinações, inconsistências visuais, retrabalho e riscos de publicação.
 
@@ -28,7 +28,7 @@ Leia este arquivo integralmente antes de iniciar, continuar, revisar ou concluir
 | SUKUNA — Execução | Produzir imagens, áudio, edição e corrigir falhas localizadas | Materiais versionados e associados às cenas |
 | ITACHI — Validação | Conferir conteúdo, continuidade, qualidade, direitos e exportação | Checklist, evidências e pendências |
 
-A estrutura segue os princípios de preservação, inspeção e validação do [ArqMentor Skills](https://github.com/Stark-JR1/arqmentor-skills). A nomenclatura SUKUNA é uma adaptação operacional para o projeto Dark, não uma skill de vídeo confirmada no repositório.
+A estrutura segue os princípios de preservação, inspeção e validação do [ArqMentor Skills](https://github.com/Stark-JR1/arqmentor-skills). SUKUNA é formalizado como skill transversal [sukuna-execution](.agents/skills/sukuna-execution/SKILL.md), aplicada com as skills de domínio e as regras específicas deste protocolo; não substitui AIZEN nem ITACHI.
 
 ## 3. Pipeline obrigatório
 
@@ -459,6 +459,8 @@ Os comandos são convenções de linguagem natural, não scripts instalados ou a
 Referências públicas consultadas em 29/11/2026. Revalidar regras e licenças na data de uso. A consulta ao guia de produção de vídeo do Canva foi bloqueada pelo plano disponível; as instruções de Canva deste manual são práticas operacionais propostas, não uma reprodução do guia oficial nem teste de exportação.
 
 ### Changelog
+
+- v1.5 (10/12/2026): integra a skill transversal SUKUNA ao modo de execução; preserva os demais controles audiovisuais.
 
 - v1.4 (10/12/2026): corrige os campos residuais da ficha de produção (seção 4.1), remove o orçamento numérico de imagens e explicita que a contagem serve somente à rastreabilidade, em conformidade com a revogação de cotas da v1.3. Preserva os demais controles.
 

@@ -12,6 +12,9 @@ Evitar retrabalho causado por contexto perdido, decisões improvisadas e entrega
 4. Adicione `tests/ACCEPTANCE_TESTS.md` para validar o ambiente.
 5. Use tarefas reais em cópias de arquivos, nunca produção no primeiro ciclo.
 
+## Fluxo de trabalho
+AIZEN planeja e roteia; SUKUNA executa com as skills de domínio; ITACHI valida. Consulte [sukuna-execution](.agents/skills/sukuna-execution/SKILL.md).
+
 ## Estrutura
 - `PROJECT_INSTRUCTIONS.md`: comportamento principal do Projeto GPT.
 - `AGENTS.md`: acordo técnico permanente.
